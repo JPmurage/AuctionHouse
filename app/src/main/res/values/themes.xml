@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AuctionHouse" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">#238329</item>
+        <item name="colorPrimaryVariant">#124500</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Background and Surface -->
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#238329</item>
+
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">#000000</item>
+    </style>
+
+    <style name="Theme.AuctionHouse" parent="Base.Theme.AuctionHouse" />
+</resources>
